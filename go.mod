@@ -1,6 +1,6 @@
 module github.com/oskarrn93/dispatcharr-rematch
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/stretchr/testify v1.12.1
